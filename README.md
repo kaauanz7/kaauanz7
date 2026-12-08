@@ -2,7 +2,7 @@
 
 **Java Backend in training** | Learning Java OOP, then Spring Boot & REST APIs
 
-I'm starting my [Curso] degree in 2027 and building my path as a backend developer.
+I'm about to start my Systems Analysis and Development (ADS) degree and building my path as a backend developer.
 This profile is where I document that journey.
 
 ## What I'm doing now
