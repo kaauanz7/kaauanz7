@@ -1,16 +1,24 @@
-## Hi there 👋
+**Hi, my name is Kauan!**
 
-<!--
-**kaauanz7/kaauanz7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Backend in training** | Learning Java OOP, then Spring Boot & REST APIs
 
-Here are some ideas to get you started:
+I'm starting my [Curso] degree in 2027 and building my path as a backend developer.
+This profile is where I document that journey.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm doing now
+-  Studying Java and Object-Oriented Programming
+-  Next: Spring Boot, REST APIs and databases
+-  Building a Java backend project to publish here
+
+## Technologies
+**Backend:** Java (learning)
+**Frontend:** HTML and CSS
+**Tools:** Git, GitHub
+
+## Projects
+- [`Curso-Java`](https://github.com/kaauanz7/Curso-Java): Java study notes and exercises
+- [`projeto-naruto`](https://github.com/kaauanz7/projeto-naruto): HTML/CSS project
+- [`projeto-cordel`](https://github.com/kaauanz7/projeto-cordel): HTML/CSS project
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/kaauanz7/
