@@ -11,7 +11,7 @@ This profile is where I document that journey.
 -  Building a Java backend project to publish here
 
 ## Technologies
-**Backend:** Java (learning)
+**Backend:** Java
 **Frontend:** HTML and CSS
 **Tools:** Git, GitHub
 
